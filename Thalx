@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>THALASSOS</title>
+<style>
+body {
+  margin:0;
+  font-family: Arial, sans-serif;
+  background:#0a0f1f;
+  color:white;
+  text-align:center;
+}
+header {
+  padding:60px 20px;
+}
+h1 {
+  font-size:48px;
+  margin:0;
+}
+p {
+  opacity:0.8;
+}
+button {
+  background:#00e5ff;
+  border:none;
+  padding:15px 30px;
+  border-radius:8px;
+  font-size:18px;
+  cursor:pointer;
+  margin-top:20px;
+}
+section {
+  padding:60px 20px;
+}
+.card {
+  max-width:700px;
+  margin:auto;
+}
+footer {
+  padding:30px;
+  opacity:0.6;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>🌊 THALASSOS</h1>
+  <p>The Ocean of Solana</p>
+  <a href="#"><button>Buy on Raydium</button></a>
+</header>
+
+<section>
+  <div class="card">
+    <h2>About</h2>
+    <p>
+      THALASSOS is a community driven meme coin born on Pump.fun.
+      The first wave reached 600K market cap.
+      The second wave has begun.
+    </p>
+  </div>
+</section>
+
+<section>
+  <div class="card">
+    <h2>Roadmap</h2>
+    <p>🌊 Phase 1 — Launch & Community</p>
+    <p>🌊 Phase 2 — Website & Meme Contest</p>
+    <p>🌊 Phase 3 — Buy Contest & Marketing</p>
+    <p>🌊 Phase 4 — To the Ocean 🚀</p>
+  </div>
+</section>
+
+<section>
+  <div class="card">
+    <h2>Join Community</h2>
+    <p>Twitter: add link</p>
+    <p>Telegram: add link</p>
+    <p>Dexscreener: add link</p>
+  </div>
+</section>
+
+<footer>
+  THALASSOS 2026
+</footer>
+
+</body>
+</html>
